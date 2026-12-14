@@ -1,0 +1,17 @@
+# macOS / Windows / Linux OS junk
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+node_modules/
